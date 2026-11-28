@@ -1,14 +1,28 @@
+'''
+MinHeap
+
++ the insert function used to add value to heap
++ the swim function used to restore the heap order after inserting new element by moving it up
++ the is_empty function used to check if heap is empty
++ the del_min function used to return the minimum value and remove it from the heap 
++ the sink function used to restore the heap order after deleting an element by moving it down
++ the peek_min function used to return the minimum value without removing it from the heap
++ the size function used to return the number of elements in the heap
+
+'''
+
+
+
+
 class Min_Heap:
     def __init__(self):
         self.li =[]
 
-    # add value to list
-    def insert(self,v):
-        self.li.append(v)
+    def insert(self,value):
+        self.li.append(value)
         i=len(self.li)-1
         self.swim(i)
 
-    # restore the heap order of list after inserting new element by moving it up
     def swim(self,k):
         while k>0 and self.li[k]<self.li[(k-1)//2] :
             x=self.li[k]
@@ -16,14 +30,12 @@ class Min_Heap:
             self.li[(k-1)//2]=x
             k=(k-1)//2
 
-    # check if list is empty
     def is_empty(self):
         if len(self.li)==0:
             return True
         else:
             return False
 
-    # return the minimum value and remove it from the  list 
     def del_min(self):
         if self.is_empty() is True:
             return None
@@ -32,32 +44,42 @@ class Min_Heap:
             i=(len(self.li)-1)
             self.li[0]=self.li[i]
             self.li[i]=x
-            min_el=self.li.pop()
+            min_element=self.li.pop()
             if(self.is_empty() is False):    
                 self.sink()
-                return min_el
+                return min_element
             else:
-                return min_el
-                
-    # restore the heap order of list after deleting an element by moving it down
+                return min_element
+
+
     def sink(self):
         i=0
         while True:
-            l_ch=2*i+1
-            r_ch=2*i+2
-            min=i
+            left_ch=2*i+1
+            right_ch=2*i+2
+            mini=i
 
-            if(l_ch<len(self.li)) and (self.li[l_ch]<self.li[min]):
-                min=l_ch
-            if(r_ch<len(self.li)) and (self.li[r_ch]<self.li[min]):
-                min=r_ch
-            if(min != i):
-                x=self.li[min]
-                self.li[min]=self.li[i]
+            if(left_ch<len(self.li)) and (self.li[left_ch]<self.li[mini]):
+                mini=left_ch
+            if(right_ch<len(self.li)) and (self.li[right_ch]<self.li[mini]):
+                mini=right_ch
+            if(mini != i):
+                x=self.li[mini]
+                self.li[mini]=self.li[i]
                 self.li[i]=x
-                i=min
+                i=mini
             else:
                 break
+
+    def peek_min(self):
+        if self.is_empty() is True:
+            return None
+        else:
+            min_element=self.li[0]
+            return min_element
+
+    def size(self):
+        return len(self.li)
 
 
 
@@ -67,11 +89,11 @@ if __name__ == "__main__":
     for n in val:
         c.insert(n)
     print(c.li)
+    print(c.size())
+    print(c.peek_min())
+    print(c.li)
     for i in val:
         print(c.del_min())
     print(c.del_min())
     print(c.li)
-
-
     
-
