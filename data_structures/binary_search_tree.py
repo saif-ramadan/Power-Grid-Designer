@@ -101,6 +101,8 @@ if __name__ == "__main__":
     # print(BST.search("Tarek"))
     # print(BST.search("Ziad"))
 
-    # BST.delete("Youssef")
+    # print(BST.delete("Mohamed"))
+    # print(BST.delete("Tarek"))
+    # print(BST.delete("Ziad"))
 
-    BST.in_order_traversal()
+    # BST.in_order_traversal()
