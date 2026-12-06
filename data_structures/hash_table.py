@@ -79,13 +79,16 @@ if __name__ == "__main__":
     HT.insert("Layla", 178)
     HT.insert("Karim", 25)
 
-    print(HT.get("Mohamed"))
-    print(HT.get("Tarek"))
-    print(HT.get("Ziad"))
+    # print(HT.get("Mohamed"))
+    # print(HT.get("Tarek"))
+    # print(HT.get("Ziad"))
 
-    # print(HT.delete("Mohamed"))
-    # print(HT.delete("Tarek"))
-    # print(HT.delete("Ziad"))
+    # HT.insert("Mohamed", 87)
+    # print(HT.get("Mohamed"))
+
+    # HT.delete("Mohamed")
+    # HT.delete("Tarek")
+    # HT.delete("Ziad")
 
     # print(HT.contains("Mohamed"))
     # print(HT.contains("Tarek"))
