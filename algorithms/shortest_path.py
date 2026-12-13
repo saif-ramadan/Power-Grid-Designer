@@ -1,3 +1,16 @@
+'''
+dijkstra function
+
++ returns the total power_loss and shortest path to target point 
+  from a start point
++ returns None if the target point or the start point doesn't 
+  exist or if there is no path between them
++ shortest path depends on power_loss
++ power_loss values are non negative 
+
+'''
+
+
 from data_structures.heap import Min_Heap
 from data_structures.graph import Graph
 import math
@@ -61,4 +74,11 @@ if __name__ == '__main__':
    print(dijkstra(g,-1,0))
    print(dijkstra(g,0,1))
 
+
+   g=Graph(5)
+   g.add_edge(0,1,1,4)
+   g.add_edge(0,2,1,2)
+   g.add_edge(2,1,1,1)
+   g.add_edge(3,4,1,3)
+   print(dijkstra(g,1,3))
 
