@@ -16,7 +16,7 @@ class Edge:
         if self.directed :
             arrow = "->"
         else:
-            arrow = "--"    
+            arrow = "--"
         return f"({self.u} {arrow} {self.v})"
 
 class Graph:
