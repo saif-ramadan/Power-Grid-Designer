@@ -138,7 +138,11 @@ Power-Grid-Designer/
 ├── algorithms/         # __init__.py, mst.py, shortest_path.py, fault_isolation.py, sorting.py
 ├── plots/              # benchmark plots (doubling-ratio results)
 ├── screenshots/        # demo images used in this README
+├── presentation/       # Final project presentation
 ├── benchmarks.py       # Doubling-Ratio empirical timing tests
 ├── main.py             # Streamlit app entry point
 └── requirements.txt    # Python dependencies
 ```
+
+## Final Presentation
+The final project presentation is available [here](presentation/Power_Grid_Designer.pptx).
